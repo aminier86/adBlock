@@ -1,0 +1,2 @@
+# adBlock
+bloqueo sitios 
