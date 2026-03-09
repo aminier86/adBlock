@@ -1,1 +1,13 @@
 ||snokido.com^
+*/apps/text/session/*/sync*
+*/apps/text/session/*/create*
+*/apps/text/session/*/push*
+*/apps/text/attachments*
+*/ocs/v2.php/apps/notifications/api/v2/notifications*
+*/ocs/v2.php/apps/user_status/api/v1/heartbeat*
+*/ocs/v2.php/apps/user_status/api/v1/user_status*
+*/ocs/v2.php/apps/files/api/v1/folder-tree*
+*/ocs/v2.php/apps/recommendations/api/v1/recommendations*
+*/ocs/v2.php/apps/circles/probecircles*
+*/ocs/v2.php/apps/text/workspace*
+*/core/mimeicon*
